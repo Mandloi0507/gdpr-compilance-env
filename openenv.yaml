@@ -1,0 +1,20 @@
+spec_version: 1
+name: gdpr-compliance-env
+type: step-reset
+runtime: docker
+app: server/app.py
+port: 8000
+description: >
+  An environment where AI agents learn to audit legal documents for GDPR
+  compliance violations. Agents must identify violations, cite correct
+  GDPR articles, explain the legal basis, and suggest concrete fixes.
+tasks:
+  - id: task_easy
+    name: "Single Violation Detection"
+    difficulty: easy
+  - id: task_medium
+    name: "Multi-Violation Privacy Policy"
+    difficulty: medium
+  - id: task_hard
+    name: "Cross-Jurisdiction Data Transfer Agreement"
+    difficulty: hard
